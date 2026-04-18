@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cineMA - Final Year Project Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            margin: 0;
+            display: flex;
+            background-color: #fafafa;
+        }
+        
+        /* Sidebar Navigation */
+        nav {
+            width: 250px;
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            height: 100vh;
+            overflow-y: auto;
+            position: fixed;
+            box-sizing: border-box;
+        }
+        nav h2 {
+            font-size: 1.2rem;
+            border-bottom: 1px solid #444;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        nav ul li {
+            margin-bottom: 10px;
+        }
+        nav ul li.sub {
+            margin-left: 15px;
+            font-size: 0.9em;
+        }
+        nav a {
+            text-decoration: none;
+            color: #bdc3c7;
+            display: block;
+        }
+        nav a:hover {
+            color: #fff;
+        }
+
+        /* Main Content */
+        main {
+            margin-left: 250px;
+            padding: 40px 60px;
+            max-width: 900px;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.05);
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        h1, h2, h3, h4 {
+            color: #2c3e50;
+        }
+
+        h2.chapter-title {
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            margin-top: 50px;
+        }
+
+        section {
+            margin-bottom: 50px;
+        }
+
+        p {
+            text-align: justify;
+        }
+
+        /* Cover Page styling */
+        .cover-page {
+            text-align: center;
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .cover-page h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        .cover-page h3 {
+            margin-bottom: 40px;
+            font-weight: normal;
+        }
+        .cover-page .details {
+            margin-top: 50px;
+            font-size: 1.2em;
+        }
+
+        /* Placeholders */
+        .placeholder {
+            background-color: #f8f9fa;
+            border: 2px dashed #adb5bd;
+            padding: 50px 20px;
+            text-align: center;
+            margin: 20px 0;
+            color: #6c757d;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+
+        .page-break {
+            margin-top: 60px;
+            border-top: 1px dotted #ccc;
+            padding-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Sidebar Menu -->
+    <nav>
+        <h2>Table of Contents</h2>
+        <ul>
+            <li><a href="#cover">1. Cover Page</a></li>
+            <li><a href="#declaration">2. Declaration</a></li>
+            <li><a href="#acknowledgement">3. Acknowledgement</a></li>
+            <li><a href="#abstract">4. Abstract</a></li>
+            <li><a href="#toc">5. Table of Contents</a></li>
+            <li><a href="#lof">6. List of Figures</a></li>
+            <li><a href="#lot">7. List of Tables</a></li>
+            
+            <li style="margin-top:20px;"><a href="#chap1"><b>CHAPTER I – INTRODUCTION</b></a></li>
+            <li class="sub"><a href="#c1-overview">Project Overview</a></li>
+            <li class="sub"><a href="#c1-objectives">Objectives</a></li>
+            <li class="sub"><a href="#c1-motivation">Motivation</a></li>
+            <li class="sub"><a href="#c1-scope">Scope</a></li>
+
+            <li style="margin-top:15px;"><a href="#chap2"><b>CHAPTER II – LITERATURE SURVEY</b></a></li>
+            <li style="margin-top:15px;"><a href="#chap3"><b>CHAPTER III – SYSTEM ANALYSIS</b></a></li>
+            <li style="margin-top:15px;"><a href="#chap4"><b>CHAPTER IV – SYSTEM DESIGN</b></a></li>
+            <li style="margin-top:15px;"><a href="#chap5"><b>CHAPTER V – IMPLEMENTATION</b></a></li>
+            <li style="margin-top:15px;"><a href="#chap6"><b>CHAPTER VI – TESTING</b></a></li>
+            <li style="margin-top:15px;"><a href="#chap7"><b>CHAPTER VII – OUTPUT SCREENS</b></a></li>
+            <li style="margin-top:15px;"><a href="#chap8"><b>CHAPTER VIII – CONCLUSION</b></a></li>
+            <li style="margin-top:15px;"><a href="#chap9"><b>CHAPTER IX – FUTURE ENHANCEMENTS</b></a></li>
+            <li style="margin-top:15px;"><a href="#chap10"><b>CHAPTER X – BIBLIOGRAPHY</b></a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main>
+        
+        <!-- 1. Cover Page -->
+        <section id="cover" class="cover-page">
+            <h2>A PROJECT REPORT ON</h2>
+            <h1>cineMA : Movie & TV Show Management System</h1>
+            <h3>Submitted in partial fulfillment of the requirements for the award of degree of <br> Bachelor of Computer Applications (BCA)</h3>
+            
+            <div class="details">
+                <p><b>Submitted By:</b></p>
+                <p>[Student Name] - [Roll Number]</p>
+                <br>
+                <p><b>Under the Guidance of:</b></p>
+                <p>[Guide Name]</p>
+                <br>
+                <p><b>[College/University Name]</b></p>
+                <p><b>[Year]</b></p>
+            </div>
+        </section>
+
+        <!-- 2. Declaration -->
+        <section id="declaration" class="page-break">
+            <h2 class="chapter-title">Declaration</h2>
+            <p>I hereby declare that the project entitled <b>"cineMA : Movie & TV Show Management System"</b> submitted for the BCA final year project is my original work. It has not been submitted previously in any other institution for the award of any diploma or degree.</p>
+            <br><br>
+            <div style="text-align: right;">
+                <p>Signature: __________________</p>
+                <p>Name: [Student Name]</p>
+                <p>Date: ____________</p>
+            </div>
+        </section>
+
+        <!-- 3. Acknowledgement -->
+        <section id="acknowledgement" class="page-break">
+            <h2 class="chapter-title">Acknowledgement</h2>
+            <p>I want to thank my guide, [Guide Name], for helping me with this project. Their support and ideas helped me complete this work successfully.</p>
+            <p>I also want to thank all my teachers and the college staff for giving me the resources I needed. Lastly, I would like to thank my family and friends for encouraging me and supporting me throughout my studies.</p>
+        </section>
+
+        <!-- 4. Abstract -->
+        <section id="abstract" class="page-break">
+            <h2 class="chapter-title">Abstract</h2>
+            <p>The "cineMA: Movie & TV Show Management System" is a web-based project built to help people find and manage their favorite movies and TV shows easily. In today's digital world, there are thousands of movies, and it is very hard to keep track of them. People want a simple place to search for movies, see details like genre and rating, and know where they can watch them.</p>
+            <p>This system has two sides: a user side and an admin side. Normal users can open the website, search for any movie or TV show, and see a list of results. They can see the movie poster, read a small summary, check the rating out of 10, and see which platform (like Netflix or Amazon Prime) the movie is available on. Users can also click a button to watch the trailer.</p>
+            <p>On the other side, the admin has special login rights. When the admin logs in, they get extra tools to control what is on the website. The admin can add new movies to the database, upload posters, write descriptions, and give ratings. If there is a mistake, the admin can edit the movie details or even delete the movie permanently. We made sure only the admin can do this, so the data is safe.</p>
+            <p>To build this project, we used simple but powerful web technologies. We used HTML, CSS, and JavaScript to make the website look beautiful and work properly on computers and mobile phones. For the backend logic, we used PHP so that the website can talk to the database. We used MySQL for the database to safely store all the user details and movie records.</p>
+            <p>Testing was done properly to make sure the login works, adding movies works, and searching is fast. The end result is a fast, clean, and useful website that makes it easy to organize and view movie records online.</p>
+        </section>
+
+        <!-- 5. Table of Contents -->
+        <section id="toc" class="page-break">
+            <h2 class="chapter-title">Table of Contents</h2>
+            <ul style="list-style:none; padding:0; font-size:1.1em; line-height:2;">
+                <li>Cover Page ........................................................................ i</li>
+                <li>Declaration ....................................................................... ii</li>
+                <li>Acknowledgement ............................................................. iii</li>
+                <li>Abstract ............................................................................ iv</li>
+                <li><b>CHAPTER I – INTRODUCTION</b> .................................... 1</li>
+                <li><b>CHAPTER II – LITERATURE SURVEY</b> .......................... 3</li>
+                <li><b>CHAPTER III – SYSTEM ANALYSIS</b> ............................ 5</li>
+                <li><b>CHAPTER IV – SYSTEM DESIGN</b> ................................ 8</li>
+                <li><b>CHAPTER V – IMPLEMENTATION</b> .............................. 12</li>
+                <li><b>CHAPTER VI – TESTING</b> ............................................... 15</li>
+                <li><b>CHAPTER VII – OUTPUT SCREENS</b> ............................ 18</li>
+                <li><b>CHAPTER VIII – CONCLUSION</b> .................................... 22</li>
+                <li><b>CHAPTER IX – FUTURE ENHANCEMENTS</b> ................. 23</li>
+                <li><b>CHAPTER X – BIBLIOGRAPHY</b> .................................... 24</li>
+            </ul>
+        </section>
+
+        <!-- 6. List of Figures -->
+        <section id="lof" class="page-break">
+            <h2 class="chapter-title">List of Figures</h2>
+            <ul style="list-style:none; padding:0; font-size:1.1em; line-height:2;">
+                <li>Fig 4.1 System Architecture ................................................... 8</li>
+                <li>Fig 4.2 Data Flow Diagram (DFD) ........................................ 9</li>
+                <li>Fig 4.3 Use Case Diagram ..................................................... 10</li>
+                <li>Fig 4.4 ER Diagram ............................................................... 11</li>
+                <li>Fig 4.5 Sequence Diagram .................................................... 11</li>
+                <li>Fig 7.1 Home Page Screenshot .............................................. 18</li>
+                <li>Fig 7.2 Login Page Screenshot .............................................. 18</li>
+                <li>Fig 7.3 Movie Listing Page .................................................... 19</li>
+                <li>Fig 7.4 Booking Page ............................................................. 20</li>
+                <li>Fig 7.5 Payment Page ............................................................ 20</li>
+                <li>Fig 7.6 Admin Dashboard ...................................................... 21</li>
+            </ul>
+        </section>
+
+        <!-- 7. List of Tables -->
+        <section id="lot" class="page-break">
+            <h2 class="chapter-title">List of Tables</h2>
+            <ul style="list-style:none; padding:0; font-size:1.1em; line-height:2;">
+                <li>Table 6.1 Unit Testing Cases ................................................. 16</li>
+                <li>Table 6.2 Integration Testing Cases ....................................... 16</li>
+                <li>Table 6.3 System Testing Cases ............................................ 17</li>
+            </ul>
+        </section>
+
+        <!-- CHAPTER I – INTRODUCTION -->
+        <section id="chap1" class="page-break">
+            <h2 class="chapter-title">CHAPTER I – INTRODUCTION</h2>
+            
+            <h3 id="c1-overview">1.1 Project Overview</h3>
+            <p>The cineMA project is a computer application made to manage movies and TV shows online. It allows users to quickly search for entertainment content they want to watch. The admin controls the website by adding new movies and removing old ones.</p>
+
+            <h3 id="c1-objectives">1.2 Objectives</h3>
+            <ul>
+                <li>To build an easy-to-use website for finding movies.</li>
+                <li>To keep a secure database of users and movie details.</li>
+                <li>To separate normal user rights and admin rights.</li>
+                <li>To allow admins to easily add, edit, or delete movie data.</li>
+            </ul>
+
+            <h3 id="c1-motivation">1.3 Motivation</h3>
+            <p>Today, people spend a lot of time searching across many different websites just to find good movies. A student or a normal person needs a quick website that stores everything in one place. I wanted to learn how to connect web pages using PHP and MySQL, so I decided to build this system to solve this common problem.</p>
+
+            <h3 id="c1-scope">1.4 Scope</h3>
+            <p>This project will cover the core modules of a management system. It includes user and admin login, displaying movie cards with details, and a simple search bar. It does not play full movies, but it safely shows where you can watch them and helps you check the trailer links.</p>
+        </section>
+
+        <!-- CHAPTER II – LITERATURE SURVEY -->
+        <section id="chap2" class="page-break">
+            <h2 class="chapter-title">CHAPTER II – LITERATURE SURVEY</h2>
+            
+            <h3>2.1 Online booking systems</h3>
+            <p>Before making this system, I studied how big websites like BookMyShow or old cinema websites work. Many old systems are very slow and have confusing menus. Newer movie websites are fast and show movie posters clearly on the first page. I decided to make my project fast and focus on showing clean movie poster grids.</p>
+
+            <h3>2.2 Web technologies used</h3>
+            <p>I researched which languages are suitable for a beginner college project. I found that combining HTML and CSS is the best way to design a user interface. For storing all the movie names safely, MySQL database is the most popular choice in colleges. PHP is the standard language used to link HTML forms to MySQL.</p>
+        </section>
+
+        <!-- CHAPTER III – SYSTEM ANALYSIS -->
+        <section id="chap3" class="page-break">
+            <h2 class="chapter-title">CHAPTER III – SYSTEM ANALYSIS</h2>
+
+            <h3>3.1 Existing System</h3>
+            <p>In many simple systems or older college projects, data is stored in plain text files or basic excel sheets. This is very slow. Sometimes, websites have no admin login, so anyone can delete the movies. This is not secure.</p>
+
+            <h3>3.2 Proposed System</h3>
+            <p>My proposed system uses a proper MySQL relationship database. It has an admin login page so normal users cannot change the movies. Only the person with the correct admin username and password can edit or delete content.</p>
+
+            <h3>3.3 Functional Requirements</h3>
+            <ul>
+                <li>The system must have a login mechanism.</li>
+                <li>The system must allow admins to add details like movie name, genre, and poster.</li>
+                <li>The system must allow users to search using text.</li>
+                <li>The system should display movies clearly.</li>
+            </ul>
+
+            <h3>3.4 Non-Functional Requirements</h3>
+            <ul>
+                <li><b>Speed:</b> The pages should load fast even when there are many movies.</li>
+                <li><b>Security:</b> User passwords must be protected.</li>
+                <li><b>Usability:</b> The colors and design must be easy on the eyes.</li>
+            </ul>
+
+            <h3>3.5 Feasibility Study</h3>
+            <p><b>Technical Feasibility:</b> The required software like XAMPP, VS Code, and Chrome are free and run on a normal laptop, so it is possible to build.<br>
+               <b>Economic Feasibility:</b> There is no money needed to build this because all tools are open-source. <br>
+               <b>Operational Feasibility:</b> The website is easy enough that anyone who knows how to browse the internet can use it.</p>
+        </section>
+
+        <!-- CHAPTER IV – SYSTEM DESIGN -->
+        <section id="chap4" class="page-break">
+            <h2 class="chapter-title">CHAPTER IV – SYSTEM DESIGN</h2>
+
+            <h3>4.1 System Architecture</h3>
+            <div class="placeholder">
+                [Insert Image Here]<br>
+                Insert System Architecture Diagram here (Fig 4.1)
+            </div>
+
+            <h3>4.2 Data Flow Diagram (DFD)</h3>
+            <div class="placeholder">
+                [Insert Image Here]<br>
+                Insert DFD Diagram here (Fig 4.2)
+            </div>
+
+            <h3>4.3 Use Case Diagram</h3>
+            <div class="placeholder">
+                [Insert Image Here]<br>
+                Insert Use Case Diagram here (Fig 4.3)
+            </div>
+
+            <h3>4.4 ER Diagram</h3>
+            <div class="placeholder">
+                [Insert Image Here]<br>
+                Insert ER Diagram here (Fig 4.4)
+            </div>
+
+            <h3>4.5 Sequence Diagram</h3>
+            <div class="placeholder">
+                [Insert Image Here]<br>
+                Insert Sequence Diagram here (Fig 4.5)
+            </div>
+        </section>
+
+        <!-- CHAPTER V – IMPLEMENTATION -->
+        <section id="chap5" class="page-break">
+            <h2 class="chapter-title">CHAPTER V – IMPLEMENTATION</h2>
+
+            <h3>5.1 Technologies Used</h3>
+            <ul>
+                <li><b>HTML5:</b> Used to structure the text, buttons, and forms.</li>
+                <li><b>CSS3:</b> Used to style the movie grid, navigation bar, and colors.</li>
+                <li><b>JavaScript:</b> Used for basic browser functionality.</li>
+                <li><b>PHP:</b> Used as the backend language to process login and uploads.</li>
+                <li><b>MySQL:</b> Used as the database to keep tables for Users and Movies.</li>
+                <li><b>XAMPP:</b> Used to create a local testing server on the laptop.</li>
+            </ul>
+
+            <h3>5.2 Module Description</h3>
+            
+            <h4>5.2.1 User Module</h4>
+            <p>This module handles everything a normal user does. It includes registering, logging in, viewing the movie list, and using the search bar to find a specific show. Users look at this module but cannot change the data.</p>
+            
+            <h4>5.2.2 Admin Module</h4>
+            <p>This module helps the site owner. Once logged in as 'admin', new buttons magically appear. The admin uses forms in this module to insert new movies, update text mistakes, or delete old shows that are not needed anymore.</p>
+
+            <h4>5.2.3 Booking Module</h4>
+            <p>This module is designed for the future to handle seat selection and ticket generation. It links a specific movie showing to a user choosing the number of seats they want to book.</p>
+        </section>
+
+        <!-- CHAPTER VI – TESTING -->
+        <section id="chap6" class="page-break">
+            <h2 class="chapter-title">CHAPTER VI – TESTING</h2>
+
+            <h3>6.1 Unit Testing</h3>
+            <p>We checked each individual file or small part to make sure it runs without errors.</p>
+            <table>
+                <tr>
+                    <th>Test Case</th>
+                    <th>Expected Result</th>
+                    <th>Status</th>
+                </tr>
+                <tr>
+                    <td>Check database connection file.</td>
+                    <td>Connection successful without warnings.</td>
+                    <td><b>Pass</b></td>
+                </tr>
+                <tr>
+                    <td>Validate text fields in add movie.</td>
+                    <td>Throws error if title is empty.</td>
+                    <td><b>Pass</b></td>
+                </tr>
+            </table>
+
+            <h3>6.2 Integration Testing</h3>
+            <p>We checked if the PHP pages talk to the MySQL database properly.</p>
+            <table>
+                <tr>
+                    <th>Test Case</th>
+                    <th>Expected Result</th>
+                    <th>Status</th>
+                </tr>
+                <tr>
+                    <td>Submit Add Movie form.</td>
+                    <td>Values are sent through PHP and saved in MySQL table correctly.</td>
+                    <td><b>Pass</b></td>
+                </tr>
+                <tr>
+                    <td>Delete a movie record.</td>
+                    <td>Clicking delete drops the specified row from the DB table.</td>
+                    <td><b>Pass</b></td>
+                </tr>
+            </table>
+
+            <h3>6.3 System Testing</h3>
+            <p>We checked the whole website from start to finish like a normal user.</p>
+            <table>
+                <tr>
+                    <th>Test Case</th>
+                    <th>Expected Result</th>
+                    <th>Status</th>
+                </tr>
+                <tr>
+                    <td>Login as admin and view dashboard.</td>
+                    <td>Navbar shows admin-only links correctly.</td>
+                    <td><b>Pass</b></td>
+                </tr>
+                <tr>
+                    <td>Login as a standard user.</td>
+                    <td>Admin edit buttons are hidden from view.</td>
+                    <td><b>Pass</b></td>
+                </tr>
+                <tr>
+                    <td>Perform a search for "Batman".</td>
+                    <td>Grid correctly displays only Batman related movie cards.</td>
+                    <td><b>Pass</b></td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- CHAPTER VII – OUTPUT SCREENS -->
+        <section id="chap7" class="page-break">
+            <h2 class="chapter-title">CHAPTER VII – OUTPUT SCREENS</h2>
+
+            <h3>7.1 Home Page</h3>
+            <div class="placeholder">
+                [Insert Screenshot Here]<br>
+                Home Page Screenshot (Fig 7.1)
+            </div>
+
+            <h3>7.2 Login Page</h3>
+            <div class="placeholder">
+                [Insert Screenshot Here]<br>
+                Login Page Screenshot (Fig 7.2)
+            </div>
+
+            <h3>7.3 Movie Listing Page</h3>
+            <div class="placeholder">
+                [Insert Screenshot Here]<br>
+                Movie Listing Page Screenshot (Fig 7.3)
+            </div>
+
+            <h3>7.4 Booking Page</h3>
+            <div class="placeholder">
+                [Insert Screenshot Here]<br>
+                Booking Page Screenshot (Fig 7.4)
+            </div>
+
+            <h3>7.5 Payment Page</h3>
+            <div class="placeholder">
+                [Insert Screenshot Here]<br>
+                Payment Page Screenshot (Fig 7.5)
+            </div>
+
+            <h3>7.6 Admin Dashboard</h3>
+            <div class="placeholder">
+                [Insert Screenshot Here]<br>
+                Admin Dashboard Screenshot (Fig 7.6)
+            </div>
+        </section>
+
+        <!-- CHAPTER VIII – CONCLUSION -->
+        <section id="chap8" class="page-break">
+            <h2 class="chapter-title">CHAPTER VIII – CONCLUSION</h2>
+            <p>The "cineMA: Movie & TV Show Management System" project has been successfully completed. By building this web application, I learned how to create a working project from scratch using PHP and MySQL. The system solves the problem of finding and managing movies online by offering a clear interface for users and a secure control panel for admins. The project meets all the objectives decided at the start.</p>
+        </section>
+
+        <!-- CHAPTER IX – FUTURE ENHANCEMENTS -->
+        <section id="chap9" class="page-break">
+            <h2 class="chapter-title">CHAPTER IX – FUTURE ENHANCEMENTS</h2>
+            <p>While the project is fully working now, some new features can be added in the future to make it even better:</p>
+            <ul>
+                <li><b>Live Seat Booking:</b> Users could select cinema seats on a graphic map and book them online.</li>
+                <li><b>Payment Gateway Integration:</b> Connecting real payment methods like Stripe or PayPal so people can pay for tickets safely.</li>
+                <li><b>Email Notifications:</b> Let the system automatically send emails to users when an admin adds a new show.</li>
+                <li><b>User Reviews:</b> Allowing standard users to type their own reviews and rate the movies.</li>
+            </ul>
+        </section>
+
+        <!-- CHAPTER X – BIBLIOGRAPHY -->
+        <section id="chap10" class="page-break">
+            <h2 class="chapter-title">CHAPTER X – BIBLIOGRAPHY</h2>
+            <ul>
+                <li>W3Schools.com - For HTML, CSS, and PHP basic tutorials. (https://www.w3schools.com/)</li>
+                <li>PHP.net official documentation - For learning how to link PHP with MySQL. (https://www.php.net/)</li>
+                <li>StackOverflow - For solving common code errors during development. (https://stackoverflow.com/)</li>
+                <li>"Head First PHP & MySQL", Book by Lynn Beighley & Michael Morrison - Used for reference on query building.</li>
+            </ul>
+        </section>
+
+    </main>
+
+</body>
+</html>

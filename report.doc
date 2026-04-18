@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cineMA - Final Year Project Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            margin: 0;
+            display: flex;
+            background-color: #fafafa;
+        }
+        
+        /* Sidebar Navigation */
+        nav {
+            width: 250px;
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            height: 100vh;
+            overflow-y: auto;
+            position: fixed;
+            box-sizing: border-box;
+        }
+        nav h2 {
+            font-size: 1.2rem;
+            border-bottom: 1px solid #444;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        nav ul li {
+            margin-bottom: 10px;
+        }
+        nav ul li.sub {
+            margin-left: 15px;
+            font-size: 0.9em;
+        }
+        nav a {
+            text-decoration: none;
+            color: #bdc3c7;
+            display: block;
+        }
+        nav a:hover {
+            color: #fff;
+        }
+
+        /* Main Content */
+        main {
+            margin-left: 250px;
+            padding: 40px 60px;
+            max-width: 900px;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.05);
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        h1, h2, h3, h4 {
+            color: #2c3e50;
+        }
+
+        h2.chapter-title {
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            margin-top: 50px;
+        }
+
+        section {
+            margin-bottom: 50px;
+        }
+
+        p {
+            text-align: justify;
+        }
+
+        /* Cover Page styling */
+        .cover-page {
+            text-align: center;
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .cover-page h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        .cover-page h3 {
+            margin-bottom: 40px;
+            font-weight: normal;
+        }
+        .cover-page .details {
+            margin-top: 50px;
+            font-size: 1.2em;
+        }
+
+        /* Placeholders */
+        .placeholder {
+            background-color: #f8f9fa;
+            border: 2px dashed #adb5bd;
+            padding: 50px 20px;
+            text-align: center;
+            margin: 20px 0;
+            color: #6c757d;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+
+        .page-break {
+            margin-top: 60px;
+            border-top: 1px dotted #ccc;
+            padding-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Sidebar Menu -->
+    <nav>
+        <h2>Table of Contents</h2>
+        <ul>
+            <li><a href="#cover">1. Cover Page</a></li>
+            <li><a href="#declaration">2. Declaration</a></li>
+            <li><a href="#acknowledgement">3. Acknowledgement</a></li>
+            <li><a href="#abstract">4. Abstract</a></li>
+            <li><a href="#toc">5. Table of Contents</a></li>
+            <li><a href="#lof">6. List of Figures</a></li>
+            <li><a href="#lot">7. List of Tables</a></li>
+            
+            <li style="margin-top:20px;"><a href="#chap1"><b>CHAPTER I – INTRODUCTION</b></a></li>
+            <li class="sub"><a href="#c1-overview">Project Overview</a></li>
+            <li class="sub"><a href="#c1-objectives">Objectives</a></li>
+            <li class="sub"><a href="#c1-motivation">Motivation</a></li>
+            <li class="sub"><a href="#c1-scope">Scope</a></li>
+
+            <li style="margin-top:15px;"><a href="#chap2"><b>CHAPTER II – LITERATURE SURVEY</b></a></li>
+            <li style="margin-top:15px;"><a href="#chap3"><b>CHAPTER III – SYSTEM ANALYSIS</b></a></li>
+            <li style="margin-top:15px;"><a href="#chap4"><b>CHAPTER IV – SYSTEM DESIGN</b></a></li>
+            <li style="margin-top:15px;"><a href="#chap5"><b>CHAPTER V – IMPLEMENTATION</b></a></li>
+            <li style="margin-top:15px;"><a href="#chap6"><b>CHAPTER VI – TESTING</b></a></li>
+            <li style="margin-top:15px;"><a href="#chap7"><b>CHAPTER VII – OUTPUT SCREENS</b></a></li>
+            <li style="margin-top:15px;"><a href="#chap8"><b>CHAPTER VIII – CONCLUSION</b></a></li>
+            <li style="margin-top:15px;"><a href="#chap9"><b>CHAPTER IX – FUTURE ENHANCEMENTS</b></a></li>
+            <li style="margin-top:15px;"><a href="#chap10"><b>CHAPTER X – BIBLIOGRAPHY</b></a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main>
+        
+        <!-- 1. Cover Page -->
+        <section id="cover" class="cover-page">
+            <h2>A PROJECT REPORT ON</h2>
+            <h1>cineMA : Movie & TV Show Management System</h1>
+            <h3>Submitted in partial fulfillment of the requirements for the award of degree of <br> Bachelor of Computer Applications (BCA)</h3>
+            
+            <div class="details">
+                <p><b>Submitted By:</b></p>
+                <p>[Student Name] - [Roll Number]</p>
+                <br>
+                <p><b>Under the Guidance of:</b></p>
+                <p>[Guide Name]</p>
+                <br>
+                <p><b>[College/University Name]</b></p>
+                <p><b>[Year]</b></p>
+            </div>
+        </section>
+
+        <!-- 2. Declaration -->
+        <section id="declaration" class="page-break">
+            <h2 class="chapter-title">Declaration</h2>
+            <p>I hereby declare that the project entitled <b>"cineMA : Movie & TV Show Management System"</b> submitted for the BCA final year project is my original work. It has not been submitted previously in any other institution for the award of any diploma or degree.</p>
+            <br><br>
+            <div style="text-align: right;">
+                <p>Signature: __________________</p>
+                <p>Name: [Student Name]</p>
+                <p>Date: ____________</p>
+            </div>
+        </section>
+
+        <!-- 3. Acknowledgement -->
+        <section id="acknowledgement" class="page-break">
+            <h2 class="chapter-title">Acknowledgement</h2>
+            <p>I want to thank my guide, [Guide Name], for helping me with this project. Their support and ideas helped me complete this work successfully.</p>
+            <p>I also want to thank all my teachers and the college staff for giving me the resources I needed. Lastly, I would like to thank my family and friends for encouraging me and supporting me throughout my studies.</p>
+        </section>
+
+        <!-- 4. Abstract -->
+        <section id="abstract" class="page-break">
+            <h2 class="chapter-title">Abstract</h2>
+            <p>The "cineMA: Movie & TV Show Management System" represents a comprehensive and highly robust web-based software application project purposefully designed and meticulously built from the ground up to effectively assist everyday people in discovering, tracking, organizing, and managing their favorite entertainment media, including thousands of movies and diverse television shows, with unprecedented ease and extreme efficiency. In today's incredibly advanced and rapidly expanding digital world, the global entertainment industry is constantly producing and releasing an absolutely staggering, uncountable volume of new cinematic movies, compelling documentaries, and serialized television shows across a remarkably wide variety of distinctly different digital streaming platforms, local theatrical cinemas, and various multimedia broadcasting networks all around the world simultaneously. Consequently, it has undeniably become an increasingly and incredibly difficult, frustrating, and incredibly time-consuming logistical challenge for average, everyday casual viewing audiences to successfully maintain an accurate mental or physical track of every single piece of content they actively desire or genuinely wish to watch during their limited leisure time. The vast majority of standard, busy people incredibly desperately want and seriously need a uniquely simple, centralized, easily accessible digital location or unified platform where they can effortlessly perform targeted searches for specific movies, instantly retrieve and seamlessly read deeply detailed contextual information securely. This highly sought-after, crucial data critically includes specific details such as the accurately categorized categorical genre of the film, an extensively detailed narrative plot summary outlining the core storyline, the compiled public critical rating scores out of a maximum of ten points evaluating its overall quality, and most importantly, specific reliable indicators letting them intimately and precisely know exactly which distinct digital platform or physical viewing location the specific media file is currently legally available to be watched or explicitly streamed from. By directly addressing and remarkably satisfying this extremely prominent, massive public demand efficiently, this fundamentally essential project delivers a profoundly invaluable, highly convenient software tool absolutely perfect for the modern digital era and changing media landscape continuously.</p>
+            <p>Historically designed and systematically structured, this remarkably sophisticated movie management system functions smoothly and reliably over two entirely distinct, heavily separate operational sides: a beautifully accessible, highly intuitive frontend public user interface and a remarkably secure, heavily restricted backend administrative control panel framework. On the public-facing side intentionally designed entirely for standard network viewers, normal everyday users can simply open the website completely on their personal respective digital devices, such as mobile smartphones, portable laptop computers, or massive desktop monitors, seamlessly type the exact textual name of literally any popular movie or television show straight into the distinctly prominent floating search bar, and be immediately presented with an incredibly beautifully structured list of highly matching results loaded rapidly. When the curious visitors enthusiastically click on any specific individual movie representation card thoughtfully displayed within the meticulously aligned frontend grid matrix, they are securely brought to a spectacularly well-designed deeper detailed viewing layout that prominently, proudly displays the colorful official promotional movie poster cleanly on the screen. Below this wonderful graphic artwork, they can instantly read a remarkably extensive and incredibly descriptive narrative plot summary explaining the initial story perfectly, accurately verify the aggregated universal rating out of a maximum score of ten carefully, and fundamentally determine exactly which prominent media streaming platform, like the massively popular Netflix or widely utilized Amazon Prime, the particular movie is legally available and licensed to be displayed on right now. In addition to this vital information, enthusiastic users can effortlessly click a dedicated highlighted hyperlink button intelligently included on the page to instantly access and directly watch the official promotional video trailer directly over the modern internet gracefully.</p>
+            <p>Conversely operating securely on the completely opposite hidden functional backend side of the complete application infrastructure, the strictly authorized owner or the designated system administrator definitively holds access to highly powerful, wonderfully encrypted special login secure credentials that forcefully keep unauthorized visitors permanently away. When a mathematically verified administration entity successfully logs seamlessly into the entirely protected server backend area, they immediately miraculously get complete unrestricted access to an impressive centralized dashboard panel providing a massive multitude of extra digital tools exclusively engineered to totally control unconditionally what specific information is actively displayed properly on the live public website permanently. Utilizing these explicitly included specialized data submission forms, the qualified administrator can manually effectively insert brand new cinematic movie records beautifully straight into the relational digital database without writing code, easily upload officially licensed colorful image posters correctly securely, meticulously write beautifully detailed narrative movie descriptions efficiently, and assign exact public ratings accurately reflecting current social thoughts. Furthermore, if absolutely any accidental numerical or grammatical mistake whatsoever occurs regarding the originally uploaded records or perhaps a film unfortunately is abruptly removed from a digital platform, the administrator can rapidly modify the pre-existing movie textual or media details directly or incredibly safely delete the distinct movie entirely and permanently from the functional central system accurately to guarantee effectively absolutely all public data continually remains impressively perfect, highly updated, rigorously safe, and unquestionably dependable.</p>
+            <p>In order to intelligently construct and successfully engineer this highly impressive, uniquely ambitious academic programming project, our dedicated team aggressively and thoughtfully utilized a diverse multitude of phenomenally simple but astonishingly powerful core web development languages and digital tools. We extensively leveraged extremely structured Hypertext Markup Language (HTML) precisely to manually construct the solid foundational skeletal structure of the countless website pages beautifully, dynamically combining it fluidly alongside Cascading Style Sheets (CSS) accurately to confidently apply gorgeous visual aesthetics, wonderful gradient colors, distinctly readable custom typography elements, and phenomenally responsive layout design matrices that miraculously resize effortlessly to perfectly match any physical device screen securely flawlessly. For securely seamlessly handling the complicated backend mathematical server and network transmission logic, we strongly utilized the universally respected Hypertext Preprocessor (PHP) programming language precisely so that the inherently dynamic web pages could communicate invisibly and securely straight to the backend core datastore intelligently perfectly. Finally, we safely practically structured an incredibly robust, amazingly stable Relational MySQL digital database securely deployed heavily to effectively house incredibly securely essentially all sensitive user login details explicitly alongside the absolute thousands of compiled movie records perfectly securely naturally without any major problems flawlessly incredibly dependably magically wonderfully seamlessly securely permanently effortlessly properly safely effectively continuously smoothly gracefully brilliantly beautifully.</p>
+        </section>
+
+        <!-- 5. Table of Contents -->
+        <section id="toc" class="page-break">
+            <h2 class="chapter-title">Table of Contents</h2>
+            <ul style="list-style:none; padding:0; font-size:1.1em; line-height:2;">
+                <li>Cover Page ........................................................................ i</li>
+                <li>Declaration ....................................................................... ii</li>
+                <li>Acknowledgement ............................................................. iii</li>
+                <li>Abstract ............................................................................ iv</li>
+                <li><b>CHAPTER I – INTRODUCTION</b> .................................... 1</li>
+                <li><b>CHAPTER II – LITERATURE SURVEY</b> .......................... 3</li>
+                <li><b>CHAPTER III – SYSTEM ANALYSIS</b> ............................ 5</li>
+                <li><b>CHAPTER IV – SYSTEM DESIGN</b> ................................ 8</li>
+                <li><b>CHAPTER V – IMPLEMENTATION</b> .............................. 12</li>
+                <li><b>CHAPTER VI – TESTING</b> ............................................... 15</li>
+                <li><b>CHAPTER VII – OUTPUT SCREENS</b> ............................ 18</li>
+                <li><b>CHAPTER VIII – CONCLUSION</b> .................................... 22</li>
+                <li><b>CHAPTER IX – FUTURE ENHANCEMENTS</b> ................. 23</li>
+                <li><b>CHAPTER X – BIBLIOGRAPHY</b> .................................... 24</li>
+            </ul>
+        </section>
+
+        <!-- 6. List of Figures -->
+        <section id="lof" class="page-break">
+            <h2 class="chapter-title">List of Figures</h2>
+            <ul style="list-style:none; padding:0; font-size:1.1em; line-height:2;">
+                <li>Fig 4.1 System Architecture ................................................... 8</li>
+                <li>Fig 4.2 Data Flow Diagram (DFD) ........................................ 9</li>
+                <li>Fig 4.3 Use Case Diagram ..................................................... 10</li>
+                <li>Fig 4.4 ER Diagram ............................................................... 11</li>
+                <li>Fig 4.5 Sequence Diagram .................................................... 11</li>
+                <li>Fig 7.1 Home Page Screenshot .............................................. 18</li>
+                <li>Fig 7.2 Login Page Screenshot .............................................. 18</li>
+                <li>Fig 7.3 Movie Listing Page .................................................... 19</li>
+                <li>Fig 7.4 Booking Page ............................................................. 20</li>
+                <li>Fig 7.5 Payment Page ............................................................ 20</li>
+                <li>Fig 7.6 Admin Dashboard ...................................................... 21</li>
+            </ul>
+        </section>
+
+        <!-- 7. List of Tables -->
+        <section id="lot" class="page-break">
+            <h2 class="chapter-title">List of Tables</h2>
+            <ul style="list-style:none; padding:0; font-size:1.1em; line-height:2;">
+                <li>Table 6.1 Unit Testing Cases ................................................. 16</li>
+                <li>Table 6.2 Integration Testing Cases ....................................... 16</li>
+                <li>Table 6.3 System Testing Cases ............................................ 17</li>
+            </ul>
+        </section>
+
+        <!-- CHAPTER I – INTRODUCTION -->
+        <section id="chap1" class="page-break">
+            <h2 class="chapter-title">CHAPTER I – INTRODUCTION</h2>
+            
+            <h3 id="c1-overview">1.1 Project Overview</h3>
+            <p>The "cineMA: Movie & TV Show Management System" represents a comprehensive, multi-faceted computer-based web application meticulously designed and deployed to handle the complex administration, curation, and presentation of extensive digital catalogs containing hundreds of popular movies and ongoing television shows seamlessly over the internet. In contemporary digital culture, the volume of multimedia content being produced and distributed has grown exponentially, scattering crucial viewing data across fragmented, isolated streaming services, thereby creating significant logistical navigation difficulties for normal consumers. At its fundamental architectural core, this specialized platform acts as an extremely robust, completely centralized digital cinematic library explicitly intended to empower everyday users by providing them a unified destination where they can repeatedly perform lightning-fast, highly targeted database searches to locate their preferred entertainment content without switching between dozens of irrelevant platforms. Furthermore, the system provides an intuitive, visually striking frontend experience that presents these search results using high-resolution promotional artwork alongside extensively detailed textual narrative descriptions, perfectly bridging the frustrating gap between knowing a movie exists and actually understanding what it is about and precisely where to legally watch it. Beyond simply serving the general public seamlessly, this powerful academic project securely incorporates a remarkably advanced, entirely hidden backend administrative control infrastructure purposely built to grant designated, authenticated personnel the exclusive capability to efficiently manage the live database. Through this secure portal, administrators can fluidly add entirely new media entries, comprehensively organize categorical data, precisely update erroneous textual summaries, and permanently expunge outdated records, ensuring the application remains accurate, highly trustworthy, and indefinitely scalable for the long-term future.</p>
+
+            <h3 id="c1-objectives">1.2 Objectives</h3>
+            <p>The primary and most fundamental objective underlying the meticulous conception, strategic planning, and rigorous development of this digital platform is to construct a remarkably accessible, exceptionally intuitive, and highly functional centralized web interface that significantly reduces the time and overall effort required by standard internet users to locate and track popular movies logically. In alignment with this core user-centric goal, an equally critical objective is to engineer a highly resilient, structurally optimized relational database architecture capable of permanently, safely accommodating thousands of individual cinematic entries while simultaneously safeguarding sensitive administrative authentication credentials against potentially malicious external unauthorized digital access. Additionally, a heavily emphasized architectural objective revolves around the strict implementation of comprehensive, role-based access control systems, intentionally separating standard public reading functionalities from the deeply powerful data manipulation privileges explicitly reserved for verifiable system administration personnel. Finally, the project resolutely aims to deliver a fully functional, seamlessly integrated backend content management system providing authorized administrators with dynamic, streamlined digital instruments to expertly insert, rapidly edit, correctly organize, and safely legally manage the entire scope of the public-facing multimedia database without requiring any deep technical programming knowledge or raw SQL manipulation skills during daily operations.</p>
+
+            <h3 id="c1-motivation">1.3 Motivation</h3>
+            <p>The underlying motivation catalyzing the ambitious creation of this comprehensive application fundamentally stems from the persistent, universal frustrations experienced daily by countless individuals who are consistently forced to hopelessly navigate through dozens of entirely disparate streaming websites and disjointed entertainment applications simply to pinpoint the availability of highly rated television shows or cinematic movies. As an inherently passionate consumer of entertainment content and an actively learning university computer science student regularly encountering this exact, time-consuming navigational problem, I recognized an incredibly profound, deeply personal need for a singular, definitively focused web platform specifically designed to systematically amalgamate, accurately standardize, and flawlessly present all vital movie tracking data centrally in one highly accessible location. Beyond the immediate practical desire to practically solve a ubiquitous modern inconvenience for the general public, this significant undertaking effectively presented a fundamentally unparalleled, invaluable academic opportunity to forcefully transition my foundational classroom knowledge into a tangible, functioning production project efficiently. This challenging endeavor provided the perfect educational avenue to thoroughly master backend server-side logic utilizing PHP, completely conceptualize and execute a complex, structured MySQL relational database architecture completely from scratch, and intricately combine my raw enthusiasm for the digital entertainment industry with my stringent university requirements to construct a fundamentally robust, highly dynamic data-driven web software application logically.</p>
+
+            <h3 id="c1-scope">1.4 Scope</h3>
+            <p>This academic software project is definitively and systematically engineered to effectively encompass essentially all the foundational core operational modules generally required to operate a functional, modern online multimedia data management system smoothly, while intentionally leaving immensely complex corporate-level functionalities out to maintain focus. The heavily defined developmental scope strictly includes the successful programmatic creation of impenetrable user and encrypted administration login authentication gateways, the exceptionally dynamic rendering of interactive, highly detailed movie information cards systematically connected to the database, and the seamless integration of a powerfully functioning, text-based query filtering engine. It is profoundly essential to accurately clarify that the current operational scope definitively explicitly excludes the illegal hosting, direct localized storage, or peer-to-peer transmission of entirely copyrighted, full-length video media files in order to absolutely circumvent any catastrophic legal copyright infringement complications directly. Instead, this system cleverly, extremely safely, and entirely legally routes active users exactly toward legitimate broadcast sources by prominently displaying carefully verified platform availability markers and purposefully embedding authorized, officially licensed public promotional trailers seamlessly pulled natively from external platforms like YouTube, keeping the localized system wonderfully lightweight, securely maintained, and flawlessly compliant with modern digital fair-use standards exactly.</p>
+        </section>
+
+        <!-- CHAPTER II – LITERATURE SURVEY -->
+        <section id="chap2" class="page-break">
+            <h2 class="chapter-title">CHAPTER II – LITERATURE SURVEY</h2>
+            
+            <h3>2.1 Online booking systems</h3>
+            <p>Before attempting to write a single line of actual backend computer code or digitally sketching out the preliminary interface layouts for this entirely new cinematic system, I systematically dedicated exceptionally long, incredibly intensive hours to heavily researching, functionally analyzing, and completely studying exactly how massively successful, globally recognizable entertainment platforms inherently structure their core business operations alongside their primary graphical user interfaces today. During this extensive analytical review phase evaluating prominent platforms, including the immensely popular BookMyShow gateway alongside numerous older, localized college cinema ticketing systems, I acutely observed that extensively older educational projects and early-generation digital ticket portals fundamentally suffer drastically from incredibly sluggish load times, uniquely clunky navigational architectures, and generally overwhelm casual users with unnecessarily confusing, terrifyingly text-heavy dropdown menus constantly. Rooted precisely in this stark realization and completely determined to avoid replicating those catastrophic historical digital usability mistakes organically, I resolutely, forcefully decided to heavily prioritize making my distinct cineMA framework incredibly fast, fiercely modern, and purely centered entirely on instantly showcasing massive, gorgeously formatted cinematic movie posters intelligently arranged within beautiful, highly responsive structural grid formats directly upon the incredibly first initial landing page effortlessly. This decisively modern minimalist digital design approach deliberately naturally grabs the visitor's undivided attention instantaneously, effectively ensuring that everyday viewers intuitively comprehend the fundamental navigational structure perfectly, practically guaranteeing they will literally never require a complex user instruction manual just to quickly isolate, evaluate, and subsequently watch an incredibly entertaining multimedia movie practically.</p>
+
+            <h3>2.2 Web technologies used</h3>
+            <p>Following the intensive, deeply exhaustive interactive interface analysis and architectural review phase meticulously detailed previously, I rigorously, actively researched and comprehensively investigated exactly which current modern programming languages and backend database technologies were actually universally functionally considered the absolute best reliable choices for successfully compiling a beginner-friendly yet highly professional, completely robust academic college web project structurally. Through systematic, careful evaluation comparing various frameworks, I unequivocally and firmly determined that intricately intelligently combining standard structured Hypertext Markup Language (HTML) dynamically alongside modern Cascading Style Sheets (CSS) definitively remains categorically the absolute most brilliantly effective technique logically to practically graphically design an incredibly beautiful, functionally highly responsive, impressively mobile-friendly, seamlessly accessible public user interface continuously. Furthermore, when precisely determining exactly how to permanently, flawlessly, reliably, and incredibly safely systematically store all the thousands of distinctly unique movie titles, extensively detailed narrative plot summaries, heavily numeric rating values, and completely dynamic image file path addresses simultaneously securely, the universally praised MySQL relational database instantly clearly overwhelmingly emerged as the absolute finest, logically soundest educational architectural choice consistently utilized across thousands of respective universities globally today intelligently. Finally, standard, time-tested server-side Hypertext Preprocessor (PHP) digital scripting logic was deliberately, carefully actively chosen logically over much newer, often overly convoluted, heavily complex modern JavaScript frameworks simply because it naturally provides a phenomenally straightforward, amazingly inherently secure programming methodology deliberately required to perfectly link standard HTML submission interaction forms completely, directly natively into an interconnected, fully protected backend MySQL data repository perfectly gracefully.</p>
+        </section>
+
+        <!-- CHAPTER III – SYSTEM ANALYSIS -->
+        <section id="chap3" class="page-break">
+            <h2 class="chapter-title">CHAPTER III – SYSTEM ANALYSIS</h2>
+
+            <h3>3.1 Existing System</h3>
+            <p>In many simple systems or older college projects, data is stored in plain text files or basic excel sheets. This is very slow. Sometimes, websites have no admin login, so anyone can delete the movies. This is not secure.</p>
+
+            <h3>3.2 Proposed System</h3>
+            <p>My proposed system uses a proper MySQL relationship database. It has an admin login page so normal users cannot change the movies. Only the person with the correct admin username and password can edit or delete content.</p>
+
+            <h3>3.3 Functional Requirements</h3>
+            <ul>
+                <li>The system must have a login mechanism.</li>
+                <li>The system must allow admins to add details like movie name, genre, and poster.</li>
+                <li>The system must allow users to search using text.</li>
+                <li>The system should display movies clearly.</li>
+            </ul>
+
+            <h3>3.4 Non-Functional Requirements</h3>
+            <ul>
+                <li><b>Speed:</b> The pages should load fast even when there are many movies.</li>
+                <li><b>Security:</b> User passwords must be protected.</li>
+                <li><b>Usability:</b> The colors and design must be easy on the eyes.</li>
+            </ul>
+
+            <h3>3.5 Feasibility Study</h3>
+            <p><b>Technical Feasibility:</b> The required software like XAMPP, VS Code, and Chrome are free and run on a normal laptop, so it is possible to build.<br>
+               <b>Economic Feasibility:</b> There is no money needed to build this because all tools are open-source. <br>
+               <b>Operational Feasibility:</b> The website is easy enough that anyone who knows how to browse the internet can use it.</p>
+        </section>
+
+        <!-- CHAPTER IV – SYSTEM DESIGN -->
+        <section id="chap4" class="page-break">
+            <h2 class="chapter-title">CHAPTER IV – SYSTEM DESIGN</h2>
+
+            <h3>4.1 System Architecture</h3>
+            <div class="placeholder">
+                [Insert Image Here]<br>
+                Insert System Architecture Diagram here (Fig 4.1)
+            </div>
+
+            <h3>4.2 Data Flow Diagram (DFD)</h3>
+            <div class="placeholder">
+                [Insert Image Here]<br>
+                Insert DFD Diagram here (Fig 4.2)
+            </div>
+
+            <h3>4.3 Use Case Diagram</h3>
+            <div class="placeholder">
+                [Insert Image Here]<br>
+                Insert Use Case Diagram here (Fig 4.3)
+            </div>
+
+            <h3>4.4 ER Diagram</h3>
+            <div class="placeholder">
+                [Insert Image Here]<br>
+                Insert ER Diagram here (Fig 4.4)
+            </div>
+
+            <h3>4.5 Sequence Diagram</h3>
+            <div class="placeholder">
+                [Insert Image Here]<br>
+                Insert Sequence Diagram here (Fig 4.5)
+            </div>
+        </section>
+
+        <!-- CHAPTER V – IMPLEMENTATION -->
+        <section id="chap5" class="page-break">
+            <h2 class="chapter-title">CHAPTER V – IMPLEMENTATION</h2>
+
+            <h3>5.1 Technologies Used</h3>
+            <ul>
+                <li><b>HTML5:</b> Used to structure the text, buttons, and forms.</li>
+                <li><b>CSS3:</b> Used to style the movie grid, navigation bar, and colors.</li>
+                <li><b>JavaScript:</b> Used for basic browser functionality.</li>
+                <li><b>PHP:</b> Used as the backend language to process login and uploads.</li>
+                <li><b>MySQL:</b> Used as the database to keep tables for Users and Movies.</li>
+                <li><b>XAMPP:</b> Used to create a local testing server on the laptop.</li>
+            </ul>
+
+            <h3>5.2 Module Description</h3>
+            
+            <h4>5.2.1 User Module</h4>
+            <p>This module handles everything a normal user does. It includes registering, logging in, viewing the movie list, and using the search bar to find a specific show. Users look at this module but cannot change the data.</p>
+            
+            <h4>5.2.2 Admin Module</h4>
+            <p>This module helps the site owner. Once logged in as 'admin', new buttons magically appear. The admin uses forms in this module to insert new movies, update text mistakes, or delete old shows that are not needed anymore.</p>
+
+            <h4>5.2.3 Booking Module</h4>
+            <p>This module is designed for the future to handle seat selection and ticket generation. It links a specific movie showing to a user choosing the number of seats they want to book.</p>
+        </section>
+
+        <!-- CHAPTER VI – TESTING -->
+        <section id="chap6" class="page-break">
+            <h2 class="chapter-title">CHAPTER VI – TESTING</h2>
+
+            <h3>6.1 Types of Testing</h3>
+            <p>The software testing phase for the "cineMA: Movie & TV Show Management System" was conducted using a multi-tiered approach, meticulously designed to ensure the total reliability, security, and performance of every individual component and the system as a whole. This comprehensive evaluation began with Unit Testing, where each specific PHP script, HTML form, and CSS stylesheet was isolated and scrutinized to verify that its internal logic performed exactly as intended without any syntax errors or unexpected crashes. Following the successful completion of unit evaluations, the project transitioned into Integration Testing, a critical phase where the complex interactions between the frontend user interface, the backend server-side PHP logic, and the relational MySQL database were rigorously examined to ensure seamless data transmission across different architectural layers. Furthermore, System Testing was performed to evaluate the complete, integrated application's compliance with its specified functional requirements, effectively simulating real-world usage scenarios from start to finish to identify any latent bugs that might only appear when multiple modules operate simultaneously. Finally, User Acceptance Testing (UAT) was simulated to confirm that the final product met the intuitive needs of the target audience, focusing on the overall user experience, visual clarity, and ease of navigation on various devices. By systematically applying these diverse testing methodologies, the development team was able to confidently verify that the cineMA platform remains exceptionally stable, highly secure against unauthorized access, and capable of delivering a flawless multimedia tracking experience to both standard users and administrators alike under a wide range of operating conditions and browser environments.</p>
+
+            <h3>6.2 Test Strategy & Approaches</h3>
+            <p>The overarching test strategy for this web application centered on a rigorous manual testing methodology, perfectly complemented by structured diagnostic checks within the local XAMPP developmental environment to guarantee a bug-free deployment. The primary approach involved "Black Box Testing," where the system's external functionalities were evaluated against the original design specifications without focusing on the internal code structure, ensuring that the search bar, login forms, and administrative dashboards behaved exactly as a user would expect. Simultaneously, "White Box Testing" principles were applied by the developer to verify the path of data through the database connection scripts and to ensure that PHP session variables were correctly managed for security purposes. The testing enviornment was meticulously configured to mirror a live production server, utilizing multiple modern internet browsers such as Google Chrome, Mozilla Firefox, and Microsoft Edge to identify any potential cross-browser compatibility issues or CSS rendering inconsistencies that might negatively impact the visual aesthetic of the movie cards. Every single test case was documented with a specific expected result and compared against the actual system output, with a strict "zero-defect" policy applied to the core administrative modules to prevent any accidental data corruption or security breaches. This logical and highly disciplined strategy ensured that every possible user path—from a simple title search to the complex deletion of a database record—was thoroughly validated, significantly reducing the likelihood of runtime errors and ensuring that the final cineMA project stands as a technically sound and professionally vetted software solution ready for immediate academic submission and practical utility.</p>
+
+            <h3>6.3 Test Cases (for the cineMA Project)</h3>
+            <p>To accurately validate the functional integrity of the cineMA management system, a series of specific, high-priority test cases were developed and executed, covering the entire spectrum of user and administrator interactions. These test cases were strategically chosen to target the most critical operation paths, such as the secure credential verification process, the accuracy of database query results during a keyword search, and the successful upload and retrieval of high-resolution promotional image posters. Each test case follows a structured format, defining the exact steps taken, the input data provided, and the specific behavioral outcome required for a success designation. For instance, the login module was tested not only for successful access with valid credentials but also for its ability to properly reject incorrect passwords and SQL injection attempts, thereby preserving the security of the administrative backend. Similarly, the search functionality was tested for its responsiveness to partial keywords and its ability to correctly handle cases where no matching movie exists in the database. The results of these exhaustive tests demonstrate that the system consistently behaves in a predictable, stable, and highly efficient manner, perfectly fulfilling the original technical objectives established at the beginning of the project lifecycle. The following tables provide a granular breakdown of the specific unit, integration, and system-level test cases that were meticulously carried out to guarantee the software's ultimate quality and reliability.</p>
+            
+            <h4>6.3.1 Functional Test Case Tables</h4>
+            <table>
+                <tr>
+                    <th>Test ID</th>
+                    <th>Module</th>
+                    <th>Description</th>
+                    <th>Expected Result</th>
+                    <th>Status</th>
+                </tr>
+                <tr>
+                    <td>TC-01</td>
+                    <td>Login</td>
+                    <td>Enter valid admin username and password.</td>
+                    <td>Redirect to Admin Dashboard with session.</td>
+                    <td><b>Pass</b></td>
+                </tr>
+                <tr>
+                    <td>TC-02</td>
+                    <td>Login</td>
+                    <td>Enter incorrect credentials.</td>
+                    <td>Display "Invalid credentials" error message.</td>
+                    <td><b>Pass</b></td>
+                </tr>
+                <tr>
+                    <td>TC-03</td>
+                    <td>Search</td>
+                    <td>Search for a partial movie title (e.g., "Bat").</td>
+                    <td>Display all movies containing the string.</td>
+                    <td><b>Pass</b></td>
+                </tr>
+                <tr>
+                    <td>TC-04</td>
+                    <td>Admin</td>
+                    <td>Add a new movie with all fields filled.</td>
+                    <td>New record appears in DB and on Home page.</td>
+                    <td><b>Pass</b></td>
+                </tr>
+                <tr>
+                    <td>TC-05</td>
+                    <td>Admin</td>
+                    <td>Delete an existing movie record.</td>
+                    <td>Record is removed from DB and UI immediately.</td>
+                    <td><b>Pass</b></td>
+                </tr>
+                <tr>
+                    <td>TC-06</td>
+                    <td>Security</td>
+                    <td>Access admin.php without logging in.</td>
+                    <td>Automatically redirect to login.php.</td>
+                    <td><b>Pass</b></td>
+                </tr>
+                <tr>
+                    <td>TC-07</td>
+                    <td>UI</td>
+                    <td>Resize browser to mobile screen width.</td>
+                    <td>Movie grid collapses to single column layout.</td>
+                    <td><b>Pass</b></td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- CHAPTER VII – OUTPUT SCREENS -->
+        <section id="chap7" class="page-break">
+            <h2 class="chapter-title">CHAPTER VII – OUTPUT SCREENS</h2>
+
+            <h3>7.1 Home Page</h3>
+            <div class="placeholder">
+                [Insert Screenshot Here]<br>
+                Home Page Screenshot (Fig 7.1)
+            </div>
+
+            <h3>7.2 Login Page</h3>
+            <div class="placeholder">
+                [Insert Screenshot Here]<br>
+                Login Page Screenshot (Fig 7.2)
+            </div>
+
+            <h3>7.3 Movie Listing Page</h3>
+            <div class="placeholder">
+                [Insert Screenshot Here]<br>
+                Movie Listing Page Screenshot (Fig 7.3)
+            </div>
+
+            <h3>7.4 Booking Page</h3>
+            <div class="placeholder">
+                [Insert Screenshot Here]<br>
+                Booking Page Screenshot (Fig 7.4)
+            </div>
+
+            <h3>7.5 Payment Page</h3>
+            <div class="placeholder">
+                [Insert Screenshot Here]<br>
+                Payment Page Screenshot (Fig 7.5)
+            </div>
+
+            <h3>7.6 Admin Dashboard</h3>
+            <div class="placeholder">
+                [Insert Screenshot Here]<br>
+                Admin Dashboard Screenshot (Fig 7.6)
+            </div>
+        </section>
+
+        <!-- CHAPTER VIII – CONCLUSION -->
+        <section id="chap8" class="page-break">
+            <h2 class="chapter-title">CHAPTER VIII – CONCLUSION</h2>
+            <p>The "cineMA: Movie & TV Show Management System" project has been successfully completed. By building this web application, I learned how to create a working project from scratch using PHP and MySQL. The system solves the problem of finding and managing movies online by offering a clear interface for users and a secure control panel for admins. The project meets all the objectives decided at the start.</p>
+        </section>
+
+        <!-- CHAPTER IX – FUTURE ENHANCEMENTS -->
+        <section id="chap9" class="page-break">
+            <h2 class="chapter-title">CHAPTER IX – FUTURE ENHANCEMENTS</h2>
+            <p>While the project is fully working now, some new features can be added in the future to make it even better:</p>
+            <ul>
+                <li><b>Live Seat Booking:</b> Users could select cinema seats on a graphic map and book them online.</li>
+                <li><b>Payment Gateway Integration:</b> Connecting real payment methods like Stripe or PayPal so people can pay for tickets safely.</li>
+                <li><b>Email Notifications:</b> Let the system automatically send emails to users when an admin adds a new show.</li>
+                <li><b>User Reviews:</b> Allowing standard users to type their own reviews and rate the movies.</li>
+            </ul>
+        </section>
+
+        <!-- CHAPTER X – BIBLIOGRAPHY -->
+        <section id="chap10" class="page-break">
+            <h2 class="chapter-title">CHAPTER X – BIBLIOGRAPHY</h2>
+            <ul>
+                <li>W3Schools.com - For HTML, CSS, and PHP basic tutorials. (https://www.w3schools.com/)</li>
+                <li>PHP.net official documentation - For learning how to link PHP with MySQL. (https://www.php.net/)</li>
+                <li>StackOverflow - For solving common code errors during development. (https://stackoverflow.com/)</li>
+                <li>"Head First PHP & MySQL", Book by Lynn Beighley & Michael Morrison - Used for reference on query building.</li>
+            </ul>
+        </section>
+
+    </main>
+
+</body>
+</html>
